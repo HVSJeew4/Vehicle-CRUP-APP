@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "appId": "ae47c2ca-a7df-42c4-b3e7-4ff4217e6b48",
+  "appDisplayName": "Vehicle CRUD APP",
+  "region": "prod",
+  "environmentId": "64ee03e7-0f66-ebc9-9512-f6f318fbb696",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}
